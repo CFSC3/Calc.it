@@ -37,3 +37,11 @@ Ter um compilador de C instalado (como o `gcc`).
 1. Clone o repositório:
    ```bash
    git clone [https://github.com/CFSC3/Calc.it.git](https://github.com/CFSC3/Calc.it.git)
+
+2. Compile o código (a flag -lm é obrigatória para vincular a biblioteca math.h):
+    ```bash
+    gcc game.c -o calcit -lm()
+
+3. Execute o programa:
+    ```bash
+    ./calcit
