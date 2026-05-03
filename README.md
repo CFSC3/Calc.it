@@ -21,11 +21,11 @@ O projeto foca na aplicação de lógica de programação, manipulação de núm
 
 ## 📸 Demonstração
 <div align="center">
-  <img src="GameC/img/img1.png" alt="Abertura do Calc.it" width="500px">
-  <img src="GameC/img/img2.png" alt="Abertura do Calc.it" width="500px">
-  <img src="GameC/img/img3.png" alt="Abertura do Calc.it" width="500px">
-  <img src="GameC/img/img4.png" alt="Abertura do Calc.it" width="500px">
-  <img src="GameC/img/img5.png" alt="Abertura do Calc.it" width="500px">
+  <img src="GameC/img/img1.png" alt="Abertura do Calc.it" width="600px">
+  <img src="GameC/img/img2.png" alt="Abertura do Calc.it" width="600px">
+  <img src="GameC/img/img3.png" alt="Abertura do Calc.it" width="600px">
+  <img src="GameC/img/img4.png" alt="Abertura do Calc.it" width="600px">
+  <img src="GameC/img/img5.png" alt="Abertura do Calc.it" width="600px">
 </div>
 
 ## 🚀 Como Executar
